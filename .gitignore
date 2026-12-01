@@ -1,0 +1,10 @@
+.DS_Store
+.env
+data/*.sqlite
+data/*.sqlite-*
+data/backups/*.sqlite
+data/exports/*.json
+data/exports/*.csv
+test/*.png
+coverage/
+npm-debug.log*

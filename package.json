@@ -1,0 +1,19 @@
+{
+  "name": "sapphire-os",
+  "version": "1.0.0",
+  "description": "Sapphire Lead's daily company operating system",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.mjs",
+    "start": "node src/server.mjs",
+    "test": "node --test --test-concurrency=1 test/api.test.mjs test/auth-report.test.mjs",
+    "test:browser": "node test/browser-smoke.mjs",
+    "admin": "node scripts/admin.mjs",
+    "verify": "npm run check && npm test && npm run admin -- integrity && npm run admin -- stats",
+    "check": "node --check src/server.mjs && node --check src/api.mjs && node --check public/js/app.js && node --check public/js/api.js"
+  }
+}
